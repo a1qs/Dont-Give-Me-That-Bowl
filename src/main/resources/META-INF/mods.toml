@@ -13,12 +13,7 @@ displayURL="https://github.com/a1qs/Dont-Give-Me-That-Bowl" #optional
 logoFile="dgmtb.png" #optional
 #credits=""
 authors="alyx"
-description='''
-A small mod that removes the bowl item after you eat a bowl with food
-'''
-
-[[mixins]]
-config="${mod_id}.mixins.json"
+description='''${mod_description}'''
 
 # The [[accessTransformers]] block allows you to declare where your AT file is.
 # If this block is omitted, a fallback attempt will be made to load an AT from META-INF/accesstransformer.cfg
@@ -29,16 +24,16 @@ config="${mod_id}.mixins.json"
 
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.${mod_id}]] #optional
-    modId="neoforge" #mandatory
-    type="required" #mandatory
-    versionRange="${neo_version_range}" #mandatory
+    modId="forge" #mandatory
+    mandatory=true #mandatory
+    versionRange="${forge_version_range}" #mandatory
     ordering="NONE"
     side="BOTH"
 
 # Here's another dependency
 [[dependencies.${mod_id}]]
     modId="minecraft"
-    type="required"
+    mandatory=true #mandatory
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
