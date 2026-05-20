@@ -92,6 +92,8 @@ configurations {
 dependencies {
     implementation("curse.maven:jei-238222:7057366")
     compileOnly("mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}")
+
+    runtimeOnly("curse.maven:farmers-delight-398521:8083481")
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
